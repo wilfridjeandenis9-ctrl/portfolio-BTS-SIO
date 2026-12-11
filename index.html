@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio de Wilfrid JEAN-DENIS, étudiant en BTS SIO à IRIS Paris, année 2026-2027 : E5, E6 et veille technologique.">
+  <title>Accueil | Mon portfolio BTS SIO</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script><script src="cursor.js" defer></script>
+  <script src="globe.js" defer></script><script src="pages.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">W</span><span>MON PORTFOLIO<span class="brand-sub">BTS SIO</span></span></a>
+    <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">☰</button>
+    <nav class="nav" id="menu"><a class="active" href="index.html" aria-current="page">Accueil</a><a href="apropos.html">À propos de moi</a><a href="entreprise.html">Entreprise</a><a href="e5.html">Épreuve E5</a><a href="e6.html">Épreuve E6</a><a href="veille.html">Veille technologique</a><a class="nav-li" href="https://www.linkedin.com/in/wilfrid-jean-denis-53a3172a9" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h4v11H4zM6 3.6a2.3 2.3 0 110 4.6 2.3 2.3 0 010-4.6zM10.2 9H14v1.6c.6-1 1.9-1.9 3.8-1.9 3.5 0 4.2 2.3 4.2 5.3V20h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V20h-4z"/></svg><span>LinkedIn</span></a></nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> PORTFOLIO ÉTUDIANT · BTS SIO · 2026-2027</p>
+        <h1>Bonjour, moi c’est <span class="gradient-text">Wilfrid JEAN-DENIS.</span></h1>
+        <h2>Étudiant en BTS SIO à IRIS Paris</h2>
+        <p class="hero-lead">J’aime comprendre comment fonctionne un système d’information, des réseaux aux services, jusqu’aux nouvelles technologies comme l’IA. Ce portfolio rassemble mes réalisations de formation et de stage, mes projets pour l’épreuve E6 et ma veille technologique. Utilisez le menu en haut de la page pour naviguer.</p>
+        <div class="hero-actions">
+          <a class="button button-primary is-soon" href="CV.pdf" aria-disabled="true" tabindex="-1">Mon CV (bientôt disponible)</a>
+          <a class="button button-ghost" href="https://www.linkedin.com/in/wilfrid-jean-denis-53a3172a9" target="_blank" rel="noopener noreferrer">Mon profil LinkedIn ↗</a>
+        </div>
+        <div class="hero-facts">
+          <div><span class="fact-number">BTS SIO</span><span class="fact-label">Formation</span></div>
+          <div><span class="fact-number">IRIS Paris</span><span class="fact-label">Établissement</span></div>
+          <div><span class="fact-number">2026-2027</span><span class="fact-label">Année en cours</span></div>
+        </div>
+      </div>
+      <div class="hero-visual globe-zone" id="globe-zone" role="img" aria-label="Globe 3D interactif en points" title="Clique pour disperser · Clique vite plusieurs fois pour exploser"></div>
+    </section>
+
+    <section class="section-wrap section-block home-go" id="acces">
+      <div class="section-heading"><p class="eyebrow">ACCÈS RAPIDE</p><h2>Où cliquer ?</h2></div>
+      <div class="go-grid">
+        <a class="go-card" href="e5.html"><span class="go-num">E5</span><strong>Épreuve E5</strong><span>Mon tableau de synthèse et mes réalisations, en formation et en entreprise.</span><em>Voir l’E5 →</em></a>
+        <a class="go-card" href="e6.html"><span class="go-num">E6</span><strong>Épreuve E6</strong><span>Mes deux projets, chacun avec sa fiche de réalisation et son TP détaillé.</span><em>Voir l’E6 →</em></a>
+        <a class="go-card" href="veille.html"><span class="go-num">C6</span><strong>Veille technologique</strong><span>Deux sujets suivis : sommaire, articles retenus et flux RSS.</span><em>Voir la veille →</em></a>
+      </div>
+      <p class="small go-more">Mon parcours, mes compétences et mes contacts sont sur la page <a class="text-link" href="apropos.html">À propos de moi</a> ; mon stage sur la page <a class="text-link" href="entreprise.html">Entreprise</a>.</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark">W</span><span>MON PORTFOLIO<span class="brand-sub">BTS SIO</span></span></a><p>Portfolio étudiant BTS SIO — IRIS Paris — 2026-2027.</p><span>© <span id="year"></span> Wilfrid JEAN-DENIS</span></footer>
+</body>
+</html>

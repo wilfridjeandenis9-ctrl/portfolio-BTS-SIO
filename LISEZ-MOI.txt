@@ -1,0 +1,11 @@
+DOCUMENTS À DÉPOSER ICI (noms exacts attendus par le site)
+
+E6_cahier_des_charges.pdf
+E6_projet1_fiche_realisation.pdf   (identique à celle envoyée à la maison des examens)
+E6_projet1_TP_detaille.pdf
+E6_projet2_fiche_realisation.pdf
+E6_projet2_TP_detaille.pdf
+schema-reseau-entreprise.png       (schéma simplifié, sans adresse publique)
+
+Le CV se dépose à la racine du site sous le nom CV.pdf.
+Mets tes documents en PDF (pas en Word) et masque mots de passe, adresses publiques et noms de clients sur les captures.
